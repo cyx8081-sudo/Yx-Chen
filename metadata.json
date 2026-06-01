@@ -1,0 +1,6 @@
+{
+  "name": "Nürburgring - The Green Hell",
+  "description": "The ultimate Chinese information portal for the Nürburgring Nordschleife and GP-Strecke.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
